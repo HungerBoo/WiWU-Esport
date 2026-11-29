@@ -3,13 +3,25 @@
     "id": "prime-league-results",
     "category": "prime",
     "badge": "Matchday",
-    "date": "28.11.2026",
-    "timestamp": 1795827581621,
+    "date": "29.11.2026",
+    "timestamp": 1795915356480,
     "tag": "Prime League // Division 7.5",
     "title": "Prime League Match-Ergebnisse",
     "description": "Die jüngsten Begegnungen der Gruppenphase: PTC 2:0 WIWU, FAKE 2:1 WIWU, WIWU 1:2 4B1F, Zer 1:2 WIWU. Vorbereitung auf die nächste Saison läuft!",
     "meta": "Spring Split 2025/26",
     "link": "https://www.primeleague.gg/de/leagues/teams/204805-wielaender-wuehlmaeuse"
+  },
+  {
+    "id": "lol-rank-hungerboo-2026-11-29",
+    "category": "lol",
+    "badge": "Rank Up",
+    "date": "29.11.2026",
+    "timestamp": 1795910400000,
+    "tag": "Riot Games // Gold III",
+    "title": "Aufstieg: HungerBoo erreicht Gold III!",
+    "description": "Glückwunsch! HungerBoo steigt von Gold IV auf Gold III (10 LP) und hält dabei 50% Winrate.",
+    "meta": "Gold III • 50% WR",
+    "link": "spielerprofil.html?player=hungerboo"
   },
   {
     "id": "smash-martin-high-voltage-overload-4-ssbu-singles-1v1-2026-11-07",
