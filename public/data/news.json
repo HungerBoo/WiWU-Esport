@@ -1,27 +1,27 @@
 [
   {
+    "id": "lol-rank-hungerboo-2026-12-03",
+    "category": "lol",
+    "badge": "Derank",
+    "date": "03.12.2026",
+    "timestamp": 1796256000000,
+    "tag": "Riot Games // Gold III",
+    "title": "Absturz: HungerBoo in Gold III",
+    "description": "Nach einer harten Serie fällt HungerBoo von Gold II auf Gold III (81 LP) zurück. Stabilität ist jetzt der Schlüssel.",
+    "meta": "Gold III • 51% WR",
+    "link": "spielerprofil.html?player=hungerboo"
+  },
+  {
     "id": "prime-league-results",
     "category": "prime",
     "badge": "Matchday",
-    "date": "01.12.2026",
-    "timestamp": 1796121413217,
+    "date": "03.12.2026",
+    "timestamp": 1796226535328,
     "tag": "Prime League // Division 7.5",
     "title": "Prime League Match-Ergebnisse",
     "description": "Die jüngsten Begegnungen der Gruppenphase: PTC 2:0 WIWU, FAKE 2:1 WIWU, WIWU 1:2 4B1F, Zer 1:2 WIWU. Vorbereitung auf die nächste Saison läuft!",
     "meta": "Spring Split 2025/26",
     "link": "https://www.primeleague.gg/de/leagues/teams/204805-wielaender-wuehlmaeuse"
-  },
-  {
-    "id": "lol-rank-hungerboo-2026-12-01",
-    "category": "lol",
-    "badge": "Rank Up",
-    "date": "01.12.2026",
-    "timestamp": 1796083200000,
-    "tag": "Riot Games // Gold II",
-    "title": "Aufstieg: HungerBoo erreicht Gold II!",
-    "description": "Glückwunsch! HungerBoo steigt von Gold IV auf Gold II (1 LP) und hält dabei 51% Winrate.",
-    "meta": "Gold II • 51% WR",
-    "link": "spielerprofil.html?player=hungerboo"
   },
   {
     "id": "smash-martin-high-voltage-overload-4-ssbu-singles-1v1-2026-11-07",
