@@ -24,18 +24,9 @@
         "tierDisplay": "Diamond IV",
         "lpDisplay": "0 LP",
         "totalLp": 2400,
-        "lastUpdated": "2026-12-07T15:14:48.466Z"
+        "lastUpdated": "2026-12-08T15:30:57.284Z"
       },
       "lpHistory": [
-        {
-          "date": "2026-03-29",
-          "totalLp": 1970,
-          "tier": "PLATINUM",
-          "rank": "I",
-          "leaguePoints": 70,
-          "wins": 37,
-          "losses": 21
-        },
         {
           "date": "2026-04-06",
           "totalLp": 1954,
@@ -926,6 +917,15 @@
           "totalLp": 2400,
           "wins": 74,
           "losses": 50
+        },
+        {
+          "date": "2026-12-08",
+          "tier": "DIAMOND",
+          "rank": "IV",
+          "leaguePoints": 0,
+          "totalLp": 2400,
+          "wins": 74,
+          "losses": 50
         }
       ]
     },
@@ -945,26 +945,17 @@
       "rank": {
         "tier": "EMERALD",
         "rank": "IV",
-        "leaguePoints": 21,
-        "wins": 219,
+        "leaguePoints": 41,
+        "wins": 220,
         "losses": 214,
         "winrate": 51,
         "hotStreak": true,
         "tierDisplay": "Emerald IV",
-        "lpDisplay": "21 LP",
-        "totalLp": 2021,
-        "lastUpdated": "2026-12-07T15:14:48.883Z"
+        "lpDisplay": "41 LP",
+        "totalLp": 2041,
+        "lastUpdated": "2026-12-08T15:30:57.656Z"
       },
       "lpHistory": [
-        {
-          "date": "2026-08-11",
-          "totalLp": 1562,
-          "tier": "GOLD",
-          "rank": "I",
-          "leaguePoints": 62,
-          "wins": 134,
-          "losses": 144
-        },
         {
           "date": "2026-08-17",
           "totalLp": 1628,
@@ -1855,6 +1846,15 @@
           "totalLp": 2021,
           "wins": 219,
           "losses": 214
+        },
+        {
+          "date": "2026-12-08",
+          "tier": "EMERALD",
+          "rank": "IV",
+          "leaguePoints": 41,
+          "totalLp": 2041,
+          "wins": 220,
+          "losses": 214
         }
       ]
     },
@@ -1882,18 +1882,9 @@
         "tierDisplay": "Platinum IV",
         "lpDisplay": "41 LP",
         "totalLp": 1641,
-        "lastUpdated": "2026-12-07T15:14:49.355Z"
+        "lastUpdated": "2026-12-08T15:30:58.021Z"
       },
       "lpHistory": [
-        {
-          "date": "2026-03-12",
-          "totalLp": 1273,
-          "tier": "GOLD",
-          "rank": "IV",
-          "leaguePoints": 73,
-          "wins": 12,
-          "losses": 9
-        },
         {
           "date": "2026-03-13",
           "totalLp": 1297,
@@ -2784,6 +2775,15 @@
           "totalLp": 1641,
           "wins": 31,
           "losses": 29
+        },
+        {
+          "date": "2026-12-08",
+          "tier": "PLATINUM",
+          "rank": "IV",
+          "leaguePoints": 41,
+          "totalLp": 1641,
+          "wins": 31,
+          "losses": 29
         }
       ]
     },
@@ -2803,26 +2803,17 @@
       "rank": {
         "tier": "GOLD",
         "rank": "III",
-        "leaguePoints": 81,
-        "wins": 199,
-        "losses": 195,
+        "leaguePoints": 79,
+        "wins": 201,
+        "losses": 197,
         "winrate": 51,
         "hotStreak": false,
         "tierDisplay": "Gold III",
-        "lpDisplay": "81 LP",
-        "totalLp": 1381,
-        "lastUpdated": "2026-12-07T15:14:49.833Z"
+        "lpDisplay": "79 LP",
+        "totalLp": 1379,
+        "lastUpdated": "2026-12-08T15:30:58.383Z"
       },
       "lpHistory": [
-        {
-          "date": "2026-08-05",
-          "totalLp": 1330,
-          "tier": "GOLD",
-          "rank": "III",
-          "leaguePoints": 30,
-          "wins": 103,
-          "losses": 97
-        },
         {
           "date": "2026-08-28",
           "totalLp": 1332,
@@ -3713,6 +3704,15 @@
           "totalLp": 1381,
           "wins": 199,
           "losses": 195
+        },
+        {
+          "date": "2026-12-08",
+          "tier": "GOLD",
+          "rank": "III",
+          "leaguePoints": 79,
+          "totalLp": 1379,
+          "wins": 201,
+          "losses": 197
         }
       ]
     },
@@ -3732,26 +3732,17 @@
       "rank": {
         "tier": "EMERALD",
         "rank": "IV",
-        "leaguePoints": 0,
-        "wins": 231,
+        "leaguePoints": 19,
+        "wins": 232,
         "losses": 220,
         "winrate": 51,
         "hotStreak": false,
         "tierDisplay": "Emerald IV",
-        "lpDisplay": "0 LP",
-        "totalLp": 2000,
-        "lastUpdated": "2026-12-07T15:14:50.241Z"
+        "lpDisplay": "19 LP",
+        "totalLp": 2019,
+        "lastUpdated": "2026-12-08T15:30:58.757Z"
       },
       "lpHistory": [
-        {
-          "date": "2026-08-07",
-          "totalLp": 1598,
-          "tier": "GOLD",
-          "rank": "I",
-          "leaguePoints": 98,
-          "wins": 146,
-          "losses": 151
-        },
         {
           "date": "2026-08-15",
           "totalLp": 1600,
@@ -4642,6 +4633,15 @@
           "totalLp": 2000,
           "wins": 231,
           "losses": 220
+        },
+        {
+          "date": "2026-12-08",
+          "tier": "EMERALD",
+          "rank": "IV",
+          "leaguePoints": 19,
+          "totalLp": 2019,
+          "wins": 232,
+          "losses": 220
         }
       ]
     },
@@ -4669,7 +4669,7 @@
         "tierDisplay": "Emerald IV",
         "lpDisplay": "0 LP",
         "totalLp": 2000,
-        "lastUpdated": "2026-12-07T15:14:50.645Z"
+        "lastUpdated": "2026-12-08T15:30:59.135Z"
       },
       "lpHistory": [
         {
@@ -5553,6 +5553,15 @@
           "totalLp": 2000,
           "wins": 57,
           "losses": 47
+        },
+        {
+          "date": "2026-12-08",
+          "tier": "EMERALD",
+          "rank": "IV",
+          "leaguePoints": 0,
+          "totalLp": 2000,
+          "wins": 57,
+          "losses": 47
         }
       ]
     },
@@ -5580,18 +5589,9 @@
         "tierDisplay": "Emerald IV",
         "lpDisplay": "71 LP",
         "totalLp": 2071,
-        "lastUpdated": "2026-12-07T15:14:51.058Z"
+        "lastUpdated": "2026-12-08T15:30:59.507Z"
       },
       "lpHistory": [
-        {
-          "date": "2026-06-13",
-          "totalLp": 2162,
-          "tier": "EMERALD",
-          "rank": "III",
-          "leaguePoints": 62,
-          "wins": 78,
-          "losses": 70
-        },
         {
           "date": "2026-06-28",
           "totalLp": 2164,
@@ -6482,6 +6482,15 @@
           "totalLp": 2071,
           "wins": 94,
           "losses": 83
+        },
+        {
+          "date": "2026-12-08",
+          "tier": "EMERALD",
+          "rank": "IV",
+          "leaguePoints": 71,
+          "totalLp": 2071,
+          "wins": 94,
+          "losses": 83
         }
       ]
     },
@@ -6509,18 +6518,9 @@
         "tierDisplay": "Emerald III",
         "lpDisplay": "58 LP",
         "totalLp": 2158,
-        "lastUpdated": "2026-12-07T15:14:51.462Z"
+        "lastUpdated": "2026-12-08T15:30:59.881Z"
       },
       "lpHistory": [
-        {
-          "date": "2026-08-02",
-          "totalLp": 2025,
-          "tier": "EMERALD",
-          "rank": "IV",
-          "leaguePoints": 25,
-          "wins": 113,
-          "losses": 109
-        },
         {
           "date": "2026-08-09",
           "totalLp": 2027,
@@ -7405,6 +7405,15 @@
         },
         {
           "date": "2026-12-07",
+          "tier": "EMERALD",
+          "rank": "III",
+          "leaguePoints": 58,
+          "totalLp": 2158,
+          "wins": 139,
+          "losses": 133
+        },
+        {
+          "date": "2026-12-08",
           "tier": "EMERALD",
           "rank": "III",
           "leaguePoints": 58,
