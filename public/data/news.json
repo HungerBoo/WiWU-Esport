@@ -3,8 +3,8 @@
     "id": "prime-league-results",
     "category": "prime",
     "badge": "Matchday",
-    "date": "10.12.2026",
-    "timestamp": 1796888430447,
+    "date": "11.12.2026",
+    "timestamp": 1796979084178,
     "tag": "Prime League // Division 7.5",
     "title": "Prime League Match-Ergebnisse",
     "description": "Die jüngsten Begegnungen der Gruppenphase: PTC 2:0 WIWU, FAKE 2:1 WIWU, WIWU 1:2 4B1F, Zer 1:2 WIWU. Vorbereitung auf die nächste Saison läuft!",
@@ -12,16 +12,16 @@
     "link": "https://www.primeleague.gg/de/leagues/teams/204805-wielaender-wuehlmaeuse"
   },
   {
-    "id": "lol-rank-atrulixx-2026-12-10",
+    "id": "lol-rank-falafl-2026-12-11",
     "category": "lol",
     "badge": "Derank",
-    "date": "10.12.2026",
-    "timestamp": 1796860800000,
-    "tag": "Riot Games // Platinum I",
-    "title": "Absturz: aTrulixx in Platinum I",
-    "description": "Nach einer harten Serie fällt aTrulixx von Emerald IV auf Platinum I (75 LP) zurück. Stabilität ist jetzt der Schlüssel.",
-    "meta": "Platinum I • 51% WR",
-    "link": "spielerprofil.html?player=atrulixx"
+    "date": "11.12.2026",
+    "timestamp": 1796947200000,
+    "tag": "Riot Games // Emerald I",
+    "title": "Absturz: Falafl in Emerald I",
+    "description": "Nach einer harten Serie fällt Falafl von Diamond IV auf Emerald I (75 LP) zurück. Stabilität ist jetzt der Schlüssel.",
+    "meta": "Emerald I • 60% WR",
+    "link": "spielerprofil.html?player=falafl"
   },
   {
     "id": "smash-martin-high-voltage-overload-4-ssbu-singles-1v1-2026-11-07",
