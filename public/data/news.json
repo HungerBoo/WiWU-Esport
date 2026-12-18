@@ -3,8 +3,8 @@
     "id": "prime-league-results",
     "category": "prime",
     "badge": "Matchday",
-    "date": "17.12.2026",
-    "timestamp": 1797461966221,
+    "date": "18.12.2026",
+    "timestamp": 1797546810994,
     "tag": "Prime League // Division 7.5",
     "title": "Prime League Match-Ergebnisse",
     "description": "Die jüngsten Begegnungen der Gruppenphase: PTC 2:0 WIWU, FAKE 2:1 WIWU, WIWU 1:2 4B1F, Zer 1:2 WIWU. Vorbereitung auf die nächste Saison läuft!",
@@ -34,17 +34,5 @@
     "description": "Martin vertritt die Wieländer Wühlmäuse offline im Ultimate Singles Bracket und erzielt den 9. Platz / 52.",
     "meta": "9. Platz / 52",
     "link": "https://www.start.gg/tournament/tgm-mini-2026-2"
-  },
-  {
-    "id": "smash-martin-downtown-smash-9-singles-1v1-main-2026-09-19",
-    "category": "smash",
-    "badge": "Tournament",
-    "date": "19.09.2026",
-    "timestamp": 1789776000000,
-    "tag": "start.gg // Offline Event",
-    "title": "Martin bei DOWNTOWN SMASH #9",
-    "description": "Martin vertritt die Wieländer Wühlmäuse offline im SINGLES 1v1 - Main Bracket und erzielt den 25. Platz / 96.",
-    "meta": "25. Platz / 96",
-    "link": "https://www.start.gg/tournament/downtown-smash-9"
   }
 ]
