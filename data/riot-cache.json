@@ -3,15 +3,6 @@
     "puuid": "gtVN2n87Ss0G0WSune3UTviYREOiP78MtG7QiRyOcY9lBQjTXLsmGubwYrGYNuFKsBvpaunqegXzyQ",
     "history": [
       {
-        "date": "2026-09-13",
-        "tier": "EMERALD",
-        "rank": "III",
-        "leaguePoints": 20,
-        "totalLp": 2120,
-        "wins": 37,
-        "losses": 21
-      },
-      {
         "date": "2026-09-14",
         "tier": "EMERALD",
         "rank": "III",
@@ -901,21 +892,21 @@
         "totalLp": 2356,
         "wins": 74,
         "losses": 51
+      },
+      {
+        "date": "2026-12-25",
+        "tier": "EMERALD",
+        "rank": "I",
+        "leaguePoints": 56,
+        "totalLp": 2356,
+        "wins": 74,
+        "losses": 51
       }
     ]
   },
   "zwuck": {
     "puuid": "LxgVya_GvYFl6urm_h7uJLHFNcIh_bfstHB0rR2z3LvIzBnnaHYFeR6VmU0Sh6cMzPmo5RJwv03Y5w",
     "history": [
-      {
-        "date": "2026-09-13",
-        "tier": "PLATINUM",
-        "rank": "IV",
-        "leaguePoints": 7,
-        "totalLp": 1607,
-        "wins": 143,
-        "losses": 155
-      },
       {
         "date": "2026-09-14",
         "tier": "PLATINUM",
@@ -1806,21 +1797,21 @@
         "totalLp": 1904,
         "wins": 221,
         "losses": 223
+      },
+      {
+        "date": "2026-12-25",
+        "tier": "PLATINUM",
+        "rank": "I",
+        "leaguePoints": 4,
+        "totalLp": 1904,
+        "wins": 221,
+        "losses": 223
       }
     ]
   },
   "1overninja1": {
     "puuid": "QpiI5gXOJUPQgPIV2A59KcsCMna5fAc45jylkihKOaYS_3Ms2Q4OP4utcbcfOeZQCKQMTh-YeZ9M4Q",
     "history": [
-      {
-        "date": "2026-09-13",
-        "tier": "GOLD",
-        "rank": "III",
-        "leaguePoints": 55,
-        "totalLp": 1355,
-        "wins": 12,
-        "losses": 9
-      },
       {
         "date": "2026-09-14",
         "tier": "GOLD",
@@ -2711,21 +2702,21 @@
         "totalLp": 1641,
         "wins": 31,
         "losses": 29
+      },
+      {
+        "date": "2026-12-25",
+        "tier": "PLATINUM",
+        "rank": "IV",
+        "leaguePoints": 41,
+        "totalLp": 1641,
+        "wins": 31,
+        "losses": 29
       }
     ]
   },
   "hungerboo": {
     "puuid": "nkO7La48fUnav8ExqOVe6MGhMbNG8MqrxuZ1QQ6JFw_JPrDJkyFvJ3WUeDux2_6Gn1-cksft-lpJzQ",
     "history": [
-      {
-        "date": "2026-09-13",
-        "tier": "SILVER",
-        "rank": "I",
-        "leaguePoints": 19,
-        "totalLp": 1119,
-        "wins": 122,
-        "losses": 129
-      },
       {
         "date": "2026-09-14",
         "tier": "SILVER",
@@ -3616,21 +3607,21 @@
         "totalLp": 1379,
         "wins": 204,
         "losses": 200
+      },
+      {
+        "date": "2026-12-25",
+        "tier": "GOLD",
+        "rank": "III",
+        "leaguePoints": 79,
+        "totalLp": 1379,
+        "wins": 204,
+        "losses": 200
       }
     ]
   },
   "atrulixx": {
     "puuid": "e7zPyr3OfGOLRdWo1Y1pOdhqq5pdh5qbYdtedO06Rw7rAJh0f3u853wh44dkMv2A5Wf7x40alrXY4A",
     "history": [
-      {
-        "date": "2026-09-13",
-        "tier": "PLATINUM",
-        "rank": "IV",
-        "leaguePoints": 97,
-        "totalLp": 1697,
-        "wins": 160,
-        "losses": 162
-      },
       {
         "date": "2026-09-14",
         "tier": "PLATINUM",
@@ -4521,21 +4512,21 @@
         "totalLp": 2000,
         "wins": 235,
         "losses": 226
+      },
+      {
+        "date": "2026-12-25",
+        "tier": "EMERALD",
+        "rank": "IV",
+        "leaguePoints": 0,
+        "totalLp": 2000,
+        "wins": 235,
+        "losses": 226
       }
     ]
   },
   "lostmyaim": {
     "puuid": "8-igGpQhYRepJsBMILWjDm_DGxvk8SKNY4U7RRummMA4ldLUTa78TEWDn-U_On2QODl1drJ8D9qVBw",
     "history": [
-      {
-        "date": "2026-09-13",
-        "tier": "EMERALD",
-        "rank": "IV",
-        "leaguePoints": 0,
-        "totalLp": 2000,
-        "wins": 57,
-        "losses": 47
-      },
       {
         "date": "2026-09-14",
         "tier": "EMERALD",
@@ -5426,21 +5417,21 @@
         "totalLp": 2000,
         "wins": 57,
         "losses": 47
+      },
+      {
+        "date": "2026-12-25",
+        "tier": "EMERALD",
+        "rank": "IV",
+        "leaguePoints": 0,
+        "totalLp": 2000,
+        "wins": 57,
+        "losses": 47
       }
     ]
   },
   "beltrin": {
     "puuid": "jy0m9r0-1MEhFa7fduvQ8owzBraPien4ku53W_8kORbs4ZJNzSTAHtzAEc_7Zd2JwFuCDomjEQYbKA",
     "history": [
-      {
-        "date": "2026-09-13",
-        "tier": "EMERALD",
-        "rank": "IV",
-        "leaguePoints": 20,
-        "totalLp": 2020,
-        "wins": 78,
-        "losses": 70
-      },
       {
         "date": "2026-09-14",
         "tier": "EMERALD",
@@ -6331,21 +6322,21 @@
         "totalLp": 2091,
         "wins": 95,
         "losses": 83
+      },
+      {
+        "date": "2026-12-25",
+        "tier": "EMERALD",
+        "rank": "IV",
+        "leaguePoints": 91,
+        "totalLp": 2091,
+        "wins": 95,
+        "losses": 83
       }
     ]
   },
   "elkant": {
     "puuid": "vXCKVuo7cWv30ABWDB5KCMk19mcvgXxlgGEIcs-Kci5CbB6iaYQKO0crFxda9bsgSEqrwwCNor0Dfg",
     "history": [
-      {
-        "date": "2026-09-13",
-        "tier": "EMERALD",
-        "rank": "III",
-        "leaguePoints": 16,
-        "totalLp": 2116,
-        "wins": 120,
-        "losses": 116
-      },
       {
         "date": "2026-09-14",
         "tier": "EMERALD",
@@ -7230,6 +7221,15 @@
       },
       {
         "date": "2026-12-24",
+        "tier": "EMERALD",
+        "rank": "III",
+        "leaguePoints": 35,
+        "totalLp": 2135,
+        "wins": 141,
+        "losses": 136
+      },
+      {
+        "date": "2026-12-25",
         "tier": "EMERALD",
         "rank": "III",
         "leaguePoints": 35,
